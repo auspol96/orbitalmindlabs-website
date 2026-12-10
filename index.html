@@ -204,7 +204,14 @@ Orbital Mind Labs</a>
 <h2 class="h2s" style="margin: 0; font-size: 36px; line-height: 1.15; color: #F8FAFC">See it on your waters.</h2>
 <p style="margin: 0; color: #BAE6FD; font-size: 17px; line-height: 1.6">Book a live console demo, or talk to us about EdgeMind for your mission.</p>
 </div>
-<a href="mailto:rattapol.kas@orbitalmindlabs.com" style="background: #38BDF8; color: #04111D; font-weight: 600; padding: 16px 28px; border-radius: 8px; font-size: 17px">Request a demo</a>
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<a href="mailto:rattapol.kas@orbitalmindlabs.com?subject=Demo%20request%20-%20Orbital%20Mind%20Labs&amp;body=Hello%2C%0A%0AI%20would%20like%20a%20demo%20of%3A%20Maritime%20Sentinel%20%2F%20EdgeMind%0A%0AName%3A%0AOrganisation%3A%0ACountry%3A%0A" style="background: #38BDF8; color: #04111D; font-weight: 600; padding: 16px 28px; border-radius: 8px; font-size: 17px">Request a demo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #BAE6FD; font-size: 15px">
+<span>or email</span>
+<span id="demo-email" style="color: #F8FAFC; font-weight: 600; user-select: all">rattapol.kas@orbitalmindlabs.com</span>
+<button id="copy-email" type="button" style="font: inherit; font-size: 14px; color: #E2E8F0; background: transparent; border: 1px solid #1E4A6E; border-radius: 6px; padding: 8px 12px; min-height: 36px; cursor: pointer">Copy</button>
+</div>
+</div>
 </div>
 </section>
 </main>
@@ -216,5 +223,13 @@ Orbital Mind Labs</a>
 </div>
 </footer>
 </div>
+<script>
+document.getElementById('copy-email').addEventListener('click', function () {
+  var b = this, t = document.getElementById('demo-email').textContent;
+  var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 2000); };
+  if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done, function () { window.getSelection().selectAllChildren(document.getElementById('demo-email')); }); }
+  else { window.getSelection().selectAllChildren(document.getElementById('demo-email')); }
+});
+</script>
 </body>
 </html>
