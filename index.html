@@ -205,11 +205,19 @@ Orbital Mind Labs</a>
 <h2 class="h2" style="margin: 0; font-size: 44px; line-height: 1.1; color: #F8FAFC">AI that runs in orbit, not on the ground.</h2>
 <p style="margin: 0; color: #94A3B8; font-size: 18px; line-height: 1.6">An on-orbit AI SDK that turns satellites from data collectors into agents that think and act.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0">
+<button id="em-video" type="button" aria-label="Play the EdgeMind video (60 seconds)" style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #1E293B; border-radius: 14px; overflow: hidden; background: #000 url('https://i.ytimg.com/vi/99vWm7p41BM/maxresdefault.jpg') center / cover no-repeat; cursor: pointer">
+<span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%; background: rgba(56,189,248,0.92); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 30px rgba(0,0,0,0.45)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#04111D"><path d="M8 5v14l11-7z"></path></svg></span>
+<span style="position: absolute; left: 14px; bottom: 12px; font: 600 13px Inter, sans-serif; color: #F8FAFC; background: rgba(7,11,20,0.75); padding: 6px 10px; border-radius: 6px">Watch · 1 min</span>
+</button>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px 24px; align-content: center">
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Process in orbit</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Real-time inference on imagery, telemetry and sensor data.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Send only what matters</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Smart filtering ranks and compresses before downlink.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Act without the ground</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Retask sensors and raise alerts autonomously.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Update over the air</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">New models and mission logic, no hardware change. Runs on ARM and RISC-V.</p></div>
+</div>
 </div>
 </div>
 </section>
@@ -290,6 +298,18 @@ Orbital Mind Labs</a>
     }).finally(function () { btn.disabled = false; btn.textContent = 'Request a demo'; });
   });
 })();
+</script>
+<script>
+document.getElementById('em-video').addEventListener('click', function () {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/99vWm7p41BM?autoplay=1&rel=0&modestbranding=1';
+  f.title = 'OML EdgeMind 60s Promo';
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:1px solid #1E293B;border-radius:14px';
+  this.replaceWith(f);
+});
 </script>
 </body>
 </html>
