@@ -38,6 +38,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 #demo-form input:focus,#demo-form textarea:focus{outline:2px solid #38BDF8;outline-offset:1px}
 #demo-form .bad{border-color:#F87171}
 .f2{display:flex;flex-wrap:wrap;gap:14px}
+@media (max-width:480px){.em-feat{grid-template-columns:1fr!important}}
 @media (max-width:640px){.navlinks a:not(.cta){display:none}#top{min-height:560px!important}}
 </style>
 </head>
@@ -212,7 +213,7 @@ Orbital Mind Labs</a>
 <span style="position: absolute; left: 14px; bottom: 12px; font: 600 13px Inter, sans-serif; color: #F8FAFC; background: rgba(7,11,20,0.75); padding: 6px 10px; border-radius: 6px">Watch · 1 min</span>
 </button>
 </div>
-<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px 24px; align-content: center">
+<div class="em-feat" style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; align-content: center">
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Process in orbit</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Real-time inference on imagery, telemetry and sensor data.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Send only what matters</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Smart filtering ranks and compresses before downlink.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; color: #F8FAFC">Act without the ground</h3><p style="margin: 0; color: #94A3B8; font-size: 15px; line-height: 1.6">Retask sensors and raise alerts autonomously.</p></div>
