@@ -48,6 +48,11 @@ table.rs td strong{color:#F8FAFC;font-weight:600}
 @media (max-width:640px){table.rs{min-width:0}table.rs thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}table.rs tr{display:block;padding:14px 16px;border-bottom:1px solid #1E293B}table.rs tr:last-child{border-bottom:0}table.rs td{display:block;padding:4px 0;border:0}table.rs td::before{content:attr(data-label);display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#64748B;margin-bottom:2px}}
 @media (max-width:480px){.em-feat{grid-template-columns:1fr!important}}
 @media (max-width:640px){.navlinks a:not(.cta){display:none}#top{min-height:560px!important}}
+.rs-hero{position:relative;border-radius:18px;overflow:hidden;border:1px solid #1E293B;background:#0A0F1A;min-height:460px;display:flex;align-items:center;padding:56px 48px}
+.rs-hero-img{position:absolute;inset:0;background:url(assets/rad-beamline.jpg) right center/cover no-repeat}
+.rs-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,15,26,.92) 0%,rgba(10,15,26,.82) 42%,rgba(10,15,26,0) 66%)}
+.rs-hero-tag{position:absolute;right:14px;bottom:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#94A3B8;background:rgba(7,11,20,.6);padding:3px 8px;border-radius:6px}
+@media (max-width:900px){.rs-hero{flex-direction:column;align-items:stretch;padding:0;min-height:0}.rs-hero-img{position:relative;inset:auto;aspect-ratio:16/10;background-image:url(assets/rad-beamline-900.jpg);background-position:72% center}.rs-hero-img::after{background:linear-gradient(0deg,#0A0F1A 0%,rgba(10,15,26,0) 45%)}.rs-hero-text{max-width:none!important;padding:8px 24px 32px}.rs-hero-tag{top:12px;bottom:auto}}
 </style>
 </head>
 <body>
@@ -104,7 +109,7 @@ Orbital Mind Labs</a>
 <div style="flex: 0 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <p style="margin: 0; color: #38BDF8; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">AI for space and sea</p>
 <h1 class="h1" style="margin: 0; font-size: 64px; line-height: 1.05; font-weight: 700; color: #F8FAFC">Intelligence from orbit to ocean.</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #94A3B8; max-width: 560px">We build AI that runs on satellites, and AI that turns satellite, AIS and IoT data into clear decisions at sea.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #94A3B8; max-width: 520px">We build AI that runs on satellites, and AI that turns satellite, AIS and IoT data into clear decisions at sea.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
 <a href="#maritime" style="background: #38BDF8; color: #04111D; font-weight: 600; padding: 14px 24px; border-radius: 8px; font-size: 16px">Explore Maritime</a>
 <a href="#edgemind" style="border: 1px solid #334155; color: #E2E8F0; font-weight: 600; padding: 14px 24px; border-radius: 8px; font-size: 16px">Explore EdgeMind</a>
@@ -239,10 +244,14 @@ Orbital Mind Labs</a>
 </section>
 
 <section id="rad-screen" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 24px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<div class="rs-hero">
+<div class="rs-hero-img" role="img" aria-label="Illustration of a synchrotron beamline end-station with an engineer at the control desk"></div>
+<div class="rs-hero-text" style="position: relative; display: flex; flex-direction: column; gap: 12px; max-width: 520px">
 <p style="margin: 0; color: #C4B5FD; font-size: 14px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">Rad-Screen</p>
 <h2 class="h2" style="margin: 0; font-size: 44px; line-height: 1.1; color: #F8FAFC">Find radiation weak spots early, before you pay for qualification.</h2>
 <p style="margin: 0; color: #94A3B8; font-size: 18px; line-height: 1.6">Early radiation-effects screening of powered satellite electronics, ahead of formal TID and SEE qualification, with AI analysis of every glitch.</p>
+</div>
+<span class="rs-hero-tag">Illustration</span>
 </div>
 <div class="steps3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
 <div style="padding: 28px; border-radius: 14px; background: #0B1220; border: 1px solid #1E293B; display: flex; flex-direction: column; gap: 10px">
