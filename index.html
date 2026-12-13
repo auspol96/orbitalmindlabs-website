@@ -48,13 +48,6 @@ table.rs td strong{color:#F8FAFC;font-weight:600}
 @media (max-width:640px){table.rs{min-width:0}table.rs thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}table.rs tr{display:block;padding:14px 16px;border-bottom:1px solid #1E293B}table.rs tr:last-child{border-bottom:0}table.rs td{display:block;padding:4px 0;border:0}table.rs td::before{content:attr(data-label);display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#64748B;margin-bottom:2px}}
 @media (max-width:480px){.em-feat{grid-template-columns:1fr!important}}
 @media (max-width:640px){.navlinks a:not(.cta){display:none}#top{min-height:560px!important}}
-.rs-beam{animation:rsBeam .9s linear infinite}@keyframes rsBeam{to{stroke-dashoffset:-60}}
-.rs-spot{animation:rsSpot 1.6s ease-in-out infinite}@keyframes rsSpot{0%,100%{opacity:.4}50%{opacity:.95}}
-.rs-chip{animation:rsChip 4s infinite}@keyframes rsChip{0%,60%,88%,100%{stroke:#475569;fill:#111827}63%,78%{stroke:#F87171;fill:#3F1D1D}}
-.rs-flag{opacity:0;animation:rsFlag 4s infinite}@keyframes rsFlag{0%,60%{opacity:0}64%,88%{opacity:1}94%,100%{opacity:0}}
-.rs-trace{animation:rsTrace 4s linear infinite}@keyframes rsTrace{from{transform:translate(792px,0)}to{transform:translate(392px,0)}}
-@media (max-width:640px){.rs-lbl{display:none}}
-@media (prefers-reduced-motion: reduce){.rs-beam,.rs-spot,.rs-chip,.rs-flag,.rs-trace{animation:none}.rs-flag{opacity:1}}
 </style>
 </head>
 <body>
@@ -251,56 +244,6 @@ Orbital Mind Labs</a>
 <h2 class="h2" style="margin: 0; font-size: 44px; line-height: 1.1; color: #F8FAFC">Find radiation weak spots early, before you pay for qualification.</h2>
 <p style="margin: 0; color: #94A3B8; font-size: 18px; line-height: 1.6">Early radiation-effects screening of powered satellite electronics, ahead of formal TID and SEE qualification, with AI analysis of every glitch.</p>
 </div>
-<div class="rs-anim-wrap" style="position: relative; border-radius: 16px; background: #0B1220; border: 1px solid #1E293B; overflow: hidden">
-<svg id="rs-anim" viewBox="0 0 1200 380" role="img" aria-label="Animation: electrons circle a synchrotron ring, an X-ray beam travels down the beamline to a powered satellite board, and live telemetry flags a glitch" style="display: block; width: 100%; height: auto">
-<defs>
-<filter id="rsGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="rsGlowU" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="380"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<radialGradient id="rsSpot"><stop offset="0" stop-color="#E9D5FF" stop-opacity=".95"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
-<pattern id="rsGrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#131C2E" stroke-width="1"/></pattern>
-<clipPath id="rsTelClip"><rect x="792" y="52" width="352" height="96"/></clipPath>
-<path id="rsRing" d="M65,190 A265,105 0 1,0 595,190 A265,105 0 1,0 65,190 Z"/>
-</defs>
-<rect width="1200" height="380" fill="url(#rsGrid)"/>
-<!-- ring -->
-<use href="#rsRing" fill="none" stroke="#1E293B" stroke-width="14"/>
-<use href="#rsRing" fill="none" stroke="#334155" stroke-width="5"/>
-<use href="#rsRing" fill="none" stroke="#7C3AED" stroke-width="1.2" opacity=".6"/>
-<g transform="translate(593.7 200.5) rotate(104.2)"><rect x="-13.9" y="-9.0" width="27.9" height="18.0" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-10.9" y="-7.0" width="21.9" height="5.4" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(563.5 239.7) rotate(143.6)"><rect x="-15.2" y="-9.8" width="30.4" height="19.7" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-12.2" y="-7.8" width="24.4" height="5.9" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(497.7 271.3) rotate(162.0)"><rect x="-16.2" y="-10.5" width="32.5" height="21.0" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-13.2" y="-8.5" width="26.5" height="6.3" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(406.5 290.5) rotate(173.2)"><rect x="-16.9" y="-10.9" width="33.7" height="21.8" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-13.9" y="-8.9" width="27.7" height="6.5" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(303.5 294.5) rotate(-177.7)"><rect x="-17.0" y="-11.0" width="34.0" height="22.0" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-14.0" y="-9.0" width="28.0" height="6.6" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(204.7 282.5) rotate(-168.0)"><rect x="-16.6" y="-10.7" width="33.2" height="21.5" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-13.6" y="-8.7" width="27.2" height="6.4" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(124.8 256.5) rotate(-154.1)"><rect x="-15.8" y="-10.2" width="31.5" height="20.4" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-12.8" y="-8.2" width="25.5" height="6.1" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(76.3 220.3) rotate(-127.3)"><rect x="-14.6" y="-9.4" width="29.2" height="18.9" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-11.6" y="-7.4" width="23.2" height="5.7" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(66.3 179.5) rotate(-75.8)"><rect x="-13.3" y="-8.6" width="26.5" height="17.2" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-10.3" y="-6.6" width="20.5" height="5.1" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(96.5 140.3) rotate(-36.4)"><rect x="-12.0" y="-7.8" width="24.0" height="15.5" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-9.0" y="-5.8" width="18.0" height="4.7" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(162.3 108.7) rotate(-18.0)"><rect x="-11.0" y="-7.1" width="21.9" height="14.2" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-8.0" y="-5.1" width="15.9" height="4.3" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(253.5 89.5) rotate(-6.8)"><rect x="-10.3" y="-6.7" width="20.7" height="13.4" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-7.3" y="-4.7" width="14.7" height="4.0" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(356.5 85.5) rotate(2.3)"><rect x="-10.2" y="-6.6" width="20.4" height="13.2" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-7.2" y="-4.6" width="14.4" height="4.0" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(455.3 97.5) rotate(12.0)"><rect x="-10.6" y="-6.9" width="21.2" height="13.7" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-7.6" y="-4.9" width="15.2" height="4.1" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(535.2 123.5) rotate(25.9)"><rect x="-11.4" y="-7.4" width="22.9" height="14.8" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-8.4" y="-5.4" width="16.9" height="4.4" rx="2" fill="#4F63B8" opacity=".55"/></g><g transform="translate(583.7 159.7) rotate(52.7)"><rect x="-12.6" y="-8.2" width="25.2" height="16.3" rx="3" fill="#2B3A7A" stroke="#4F63B8" stroke-width="1"/><rect x="-9.6" y="-6.2" width="19.2" height="4.9" rx="2" fill="#4F63B8" opacity=".55"/></g>
-<!-- electron bunches -->
-<g filter="url(#rsGlow)">
-<circle r="5" fill="#F5F3FF"><animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto"><mpath href="#rsRing"/></animateMotion></circle>
-<circle r="5" fill="#F5F3FF"><animateMotion dur="3.2s" begin="-1.07s" repeatCount="indefinite"><mpath href="#rsRing"/></animateMotion></circle>
-<circle r="5" fill="#F5F3FF"><animateMotion dur="3.2s" begin="-2.13s" repeatCount="indefinite"><mpath href="#rsRing"/></animateMotion></circle>
-</g>
-<!-- beamline -->
-<line x1="330" y1="295" x2="868" y2="295" stroke="#1E293B" stroke-width="16" stroke-linecap="round"/>
-<line x1="330" y1="295" x2="868" y2="295" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
-<rect x="520" y="282" width="10" height="26" rx="2" fill="#64748B"/>
-<rect x="700" y="282" width="10" height="26" rx="2" fill="#64748B"/>
-<line class="rs-beam" x1="330" y1="295" x2="868" y2="295" stroke="#C4B5FD" stroke-width="3" stroke-dasharray="26 34" filter="url(#rsGlowU)"/>
-<!-- board -->
-<g transform="translate(880 238)">
-<rect width="200" height="118" rx="8" fill="#0C2E26" stroke="#14B8A6" stroke-opacity=".55"/>
-<path d="M14 20H70M14 98H60M120 98H186M150 20H186M70 20V60H96M120 98V72" stroke="#14B8A6" stroke-opacity=".35" fill="none"/>
-<rect x="20" y="34" width="34" height="34" rx="3" fill="#111827" stroke="#334155"/>
-<rect x="142" y="34" width="40" height="26" rx="3" fill="#111827" stroke="#334155"/>
-<rect x="150" y="70" width="24" height="16" rx="2" fill="#111827" stroke="#334155"/>
-<rect class="rs-chip" x="72" y="44" width="48" height="48" rx="4" fill="#111827" stroke="#475569"/>
-<text x="96" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#64748B">OBC</text>
-<circle class="rs-spot" cx="96" cy="68" r="34" fill="url(#rsSpot)"/>
-</g>
-<!-- telemetry -->
-<rect x="780" y="28" width="376" height="132" rx="10" fill="#070B14" stroke="#1E293B"/>
-<text class="rs-lbl" x="796" y="46" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#64748B">LIVE TELEMETRY</text>
-<g class="rs-flag"><rect x="1036" y="34" width="108" height="20" rx="10" fill="#7F1D1D"/><text x="1090" y="48" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#FCA5A5">Glitch flagged</text></g>
-<g clip-path="url(#rsTelClip)"><polyline class="rs-trace" points="0,118.0 8,122.8 16,124.1 24,122.3 32,120.9 40,122.3 48,124.8 56,124.9 64,120.9 72,115.8 80,113.3 88,114.2 96,115.6 104,114.4 112,111.2 120,109.8 128,112.4 136,117.5 144,120.8 152,120.7 160,119.5 168,120.4 176,123.9 184,126.7 192,125.5 200,92.0 208,92.0 216,116.6 224,117.8 232,117.3 240,113.7 248,109.8 256,109.3 264,112.7 272,116.7 280,117.9 288,116.8 296,116.8 304,120.1 312,124.7 320,126.8 328,124.7 336,121.0 344,119.4 352,120.4 360,121.1 368,118.5 376,113.5 384,110.0 392,110.6 400,113.7 400,118.0 408,122.8 416,124.1 424,122.3 432,120.9 440,122.3 448,124.8 456,124.9 464,120.9 472,115.8 480,113.3 488,114.2 496,115.6 504,114.4 512,111.2 520,109.8 528,112.4 536,117.5 544,120.8 552,120.7 560,119.5 568,120.4 576,123.9 584,126.7 592,125.5 600,92.0 608,92.0 616,116.6 624,117.8 632,117.3 640,113.7 648,109.8 656,109.3 664,112.7 672,116.7 680,117.9 688,116.8 696,116.8 704,120.1 712,124.7 720,126.8 728,124.7 736,121.0 744,119.4 752,120.4 760,121.1 768,118.5 776,113.5 784,110.0 792,110.6 800,113.7" fill="none" stroke="#22D3EE" stroke-width="2" transform="translate(792 0)"/></g>
-<!-- labels -->
-<text class="rs-lbl" x="330" y="194" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#64748B">Electron storage ring</text>
-<text class="rs-lbl" x="600" y="329" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#64748B">X-ray beamline</text>
-<text class="rs-lbl" x="980" y="374" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" fill="#64748B">Your powered board</text>
-</svg>
-</div>
 <div class="steps3" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
 <div style="padding: 28px; border-radius: 14px; background: #0B1220; border: 1px solid #1E293B; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C4B5FD">01</span>
@@ -426,6 +369,5 @@ document.getElementById('em-video').addEventListener('click', function () {
   this.replaceWith(f);
 });
 </script>
-<script>(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){var a=document.getElementById('rs-anim');if(a&&a.pauseAnimations)a.pauseAnimations();}})();</script>
 </body>
 </html>
